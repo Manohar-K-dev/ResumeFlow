@@ -1,0 +1,2 @@
+npm install express dotenv cors bcrypt jsonwebtoken mongoose multer
+npm install --save-dev nodemon
